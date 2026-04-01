@@ -1,0 +1,8 @@
+face_recognition
+opencv-python
+ultralytics
+pyttsx3
+firebase-admin
+python-dotenv
+requests
+numpy

@@ -1,0 +1,1 @@
+"""Hardware main entrypoint scaffold."""

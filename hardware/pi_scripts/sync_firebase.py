@@ -1,0 +1,1 @@
+"""Firebase sync module scaffold."""

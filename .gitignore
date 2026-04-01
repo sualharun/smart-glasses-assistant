@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
+
+# Model/data artifacts
+*.pkl
+known_faces.pkl
+pills.json
+
+# Node / React Native / Expo
+node_modules/
+.expo/
+.expo-shared/
+dist/
+build/
+
+# Environment / secrets
+.env
+*.env
+config/.env
+serviceAccountKey.json
+*.key
+*.pem
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
